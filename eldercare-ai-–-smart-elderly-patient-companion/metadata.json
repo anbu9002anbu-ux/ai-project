@@ -1,0 +1,6 @@
+{
+  "name": "ElderCare AI – Smart Elderly Patient Companion",
+  "description": "Senior-friendly Tamil voice-guided healthcare companion for daily medicine reminders, vital health tracking, and family caregiver updates.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

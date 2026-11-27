@@ -1,0 +1,6 @@
+{
+  "name": "UPI GUARDIAN AI - Your Money Bodyguard",
+  "description": "Check any UPI message, SMS, WhatsApp text, link, or QR request for fraud in simple Tamil Tanglish before sending money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

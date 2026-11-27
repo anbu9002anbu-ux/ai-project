@@ -1,0 +1,6 @@
+{
+  "name": "BLACKMAIL SHIELD",
+  "description": "Police-shield inspired chat extortion and blackmail detector that scans messages for threat patterns and scores risk instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
